@@ -40,7 +40,8 @@ query(
 ```
 
 Will result in this nice pie chart:
-![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_flirt_15.png)
+
+![](../blob/master/examples/example_flirt_15.png)
 
 There is some internal logic that tries to guess the output format (pie, line, stacked bar, etc.), but it can be forced to specific ones if desired (results not guaranteed).
 
