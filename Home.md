@@ -1,6 +1,8 @@
 ## Getting Started
 [[Installation Instructions]]
 
+[[Frequently Asked Questions]]
+
 ## Triple Agent Basics
 [[Included Functionality]]
 
