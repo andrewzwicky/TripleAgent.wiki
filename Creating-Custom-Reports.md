@@ -45,7 +45,7 @@ Will result in this nice pie chart:
 
 There is some internal logic that tries to guess the output format (pie, line, stacked bar, etc.), but it can be forced to specific ones if desired (results not guaranteed).
 
-## Example 2. First Mission Completed on Moderne
+## Example 2. First Completed Mission
 This example will be very similar, but we'll be using more classifiers in the counter of our `query_function`, which will add more slices to our pie chart.
 
 ```python
