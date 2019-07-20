@@ -1,6 +1,6 @@
 There are many existing reports available (all are shown off in the [examples](../tree/master/examples) folder).  However, as a general rule, the reports in the examples folders are run against all the games in SCL5.  It's possible to provide a more narrow filter as well.
 
-`get_parsed_replays` is the method that returns `Game` objects.  All parsed games that have added to the repository are available to this search.  See [](Available Replay Sources) for more information.
+`get_parsed_replays` is the method that returns `Game` objects.  All parsed games that have added to the repository are available to this search.  See [[Available Parsed Replays]] for more information.
 
 The argument to `get_parsed_replays` is a function.  This function takes one argument, an instance of [`Game`](../tree/master/triple_agent/utilities/game.py), and returns `True` or `False`.  Each game instance that the filter function returns `True` is included in the final list, and instances that return `False` are excluded.
 
