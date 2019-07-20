@@ -32,8 +32,11 @@ def _flirt_in_15_seconds(games, data_dictionary):
 This function iterates over all games, and will either increment the counter for `True` if a flirt attempt is seen, or the timeline will move past 15 seconds, so we can increment the `False` condition and move to the next game.
 
 ```python
-def categorize_flirts_in_15_seconds(games, title):
-    query(games, title, _flirt_in_15_seconds)
+query(
+    scl5_replays,
+    'Flirt Attempt % Within First 15 Seconds',
+    _flirt_in_15_seconds,
+)
 ```
 
 Will result in this nice pie chart:
@@ -68,7 +71,7 @@ query(
 ```
 
 Running this will result in another nice pie chart:
-[]()
+![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_flirt_15.png)
 
 However, this data may look nicer in a line plot.  We can do that by using `force_line=True`.
 
