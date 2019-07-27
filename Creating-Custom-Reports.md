@@ -1,5 +1,7 @@
 There are many existing reports available (all are shown off in the [examples](../tree/master/examples) folder).  This page will run through the steps of creating a custom report.
 
+The full code for this example is found at [custom_query_example.ipynb](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/custom_query_example.ipynb).
+
 ## Example 1. Flirt Attempts in First 15 Seconds
 For this example, let's create a pie graph for games where the first flirt is _attempted_ (this is an important distinction) within the first 15 seconds of the game.  For most queries, there is a function called [`query`](../tree/master/triple_agent/reports/generic_query.py) which takes a whole lot of arguments, but we'll only be focusing on a few.
 
@@ -41,7 +43,7 @@ query(
 
 Will result in this nice pie chart:
 
-![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_flirt_15.png)
+![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_pictures/example_flirt_15.png)
 
 There is some internal logic that tries to guess the output format (pie, line, stacked bar, etc.), but it can be forced to specific ones if desired (results not guaranteed).
 
