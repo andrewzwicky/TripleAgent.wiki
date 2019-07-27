@@ -4,6 +4,8 @@ There are many existing reports available (all are shown off in the [examples](.
 
 The argument to `get_parsed_replays` is a function.  This function takes one argument, an instance of [`Game`](../tree/master/triple_agent/utilities/game.py), and returns `True` or `False`.  Each game instance that the filter function returns `True` is included in the final list, and instances that return `False` are excluded.
 
+The full code for this example is found at [custom_filter_example.ipynb](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/custom_filter_example.ipynb).
+
 For example, the included `select_scl5` function looks like this:
 
 ```python
@@ -26,4 +28,4 @@ def select_short_veranda(game):
 short_veranda_games = get_parsed_replays(select_short_veranda)
 ```
 
-`short_veranda_games` can now be used in any of the pre-defined reports to analyze game data!  Check out [custom_filter_example.ipynb](../tree/master/examples/custom_filter_example.ipynb) for the full code.
+`short_veranda_games` can now be used in any of the pre-defined reports to analyze game data!
