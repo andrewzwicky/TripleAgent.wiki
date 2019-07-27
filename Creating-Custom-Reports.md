@@ -76,7 +76,7 @@ query(
 
 Running this will result in another nice pie chart:
 
-![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_first_mission.png)
+![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_pictures/example_first_mission.png)
 
 However, this data may look nicer in a line plot.  We can do that by using `force_line=True`.
 
@@ -91,6 +91,6 @@ query(
 
 Which results in this new plot, based on the same data:
 
-![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_first_mission_line.png)
+![](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/example_pictures/example_first_mission_line.png)
 
 These custom queries can be combined with [[Running Reports on Filtered Game List]] to run targeted queries against certain venues, events, etc.  Good Luck!
