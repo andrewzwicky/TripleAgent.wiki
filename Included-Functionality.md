@@ -9,4 +9,6 @@ The main innovation in TripleAgent is the ability to take a SpyParty replay file
 ## Analyze / Plot
 The TripleAgent repository contains already parsed games that can be analyzed / queried.  The games are stored as `Game` objects (found in [game.py](../blob/master/triple_agent/classes/game.py)).
 
-TripleAgent data is often better viewed in charts & graphs, and the included examples use [matplotlib](https://matplotlib.org/), [pandas](https://pandas.pydata.org/) and [Jupyter Notebook](https://jupyter.org/) to visualize the underlying data.   [[Installation Instructions]] will guide you to install this functionality.
+TripleAgent data is often better viewed in charts & graphs, and the included examples use [matplotlib](https://matplotlib.org/), [pandas](https://pandas.pydata.org/) and [Jupyter Notebook](https://jupyter.org/) to visualize the underlying data.
+
+[[Installation Instructions]] will guide you to install this functionality.
