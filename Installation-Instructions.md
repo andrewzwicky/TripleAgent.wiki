@@ -6,8 +6,9 @@ The following steps will install the basic plotting functionality, allowing you 
 2. Clone [Triple Agent Repository](https://github.com/andrewzwicky/TripleAgent)
     - Cloning this repository is the easiest way to get the data onto your computer & easily get updates in the future.
     - .zip is also an option, but would need to be re-downloaded each time.
+    - Cloning requires Github account, downloading .zip does not.
     - I've found [Github Desktop](https://desktop.github.com/) is the simplest way to clone Github repositories.
-    - Follow the [Instructions](https://help.github.com/en/desktop/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop) here to clone this repository (does require Github account).
+    - Follow the [Instructions](https://help.github.com/en/desktop/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop).
 
 3. Install Python Libraries
     - Triple Agent uses a few third party python packages to produce the pretty plots and crunch the numbers.
