@@ -1,5 +1,3 @@
-There are several important functions that TripleAgent is able to perform.  **If you are only interested in analyzing the already available game data, please skip to Analyze**.
-
 ## Fetch
 TripleAgent can fetch replays from the [SpyParty Fans](https://www.spypartyfans.com/) website, given an event name which matches the SPF websites's event name.
 
@@ -8,8 +6,7 @@ This is covered in [fetch_replays.py](../blob/master/triple_agent/organization/f
 ## Parse
 The main innovation in TripleAgent is the ability to take a SpyParty replay file and parse the timeline images into text.  In summary, this is done by using [pyautogui](https://pyautogui.readthedocs.io/en/latest/) to scroll the timeline, [mss](https://pypi.org/project/mss/) to grab screenshots of the timeline, and [tesseract](https://github.com/tesseract-ocr/tesseract) and [pytesseract](https://pypi.org/project/pytesseract/) to turn the images into actual text.
 
-## Analyze
+## Analyze / Plot
 The TripleAgent repository contains already parsed games that can be analyzed / queried.  The games are stored as `Game` objects (found in [game.py](../blob/master/triple_agent/classes/game.py)).
 
-## Plot
-TripleAgent data is often better viewed in charts & graphs, and the included examples use [matplotlib](https://matplotlib.org/), [pandas](https://pandas.pydata.org/) and [Jupyter Notebook](https://jupyter.org/) to visualize the underlying data.
+TripleAgent data is often better viewed in charts & graphs, and the included examples use [matplotlib](https://matplotlib.org/), [pandas](https://pandas.pydata.org/) and [Jupyter Notebook](https://jupyter.org/) to visualize the underlying data.   [[Installation Instructions]] will guide you to install this functionality.
