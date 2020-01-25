@@ -1,1 +1,0 @@
-This example is found at [custom_query_example.ipynb](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/custom_query_example.ipynb).
