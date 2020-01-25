@@ -17,7 +17,3 @@ The following steps will install the basic plotting functionality, allowing you 
 
     - Then type `powershell` in the address bar.
     - In PowerShell prompt, type `pip install .[plot]` to install the dependencies.
-
-
-All of the examples are stored as [Jupyter Notebooks](https://jupyter.org/).  To run the examples locally after installing, run `juypter lab`.  You can then navigate to the particular example, modify it if desired, and re-run the notebook.  More details can be found on the Juypter Lab [documentation](https://jupyterlab.readthedocs.io/en/latest/user/notebook.html).
-
