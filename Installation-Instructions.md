@@ -14,6 +14,8 @@ The following steps will install the basic plotting functionality, allowing you 
     - Triple Agent uses a few third party python packages to produce the pretty plots and crunch the numbers.
     - These are installed using `pip` (Python Package Installer), which is installed automatically when you install Python.
     - First, navigate to the cloned Triple Agent folder.
-
+![main screen](https://raw.githubusercontent.com/andrewzwicky/TripleAgent/master/triple_agent/images/wiki/ta_repo.png)
     - Then type `powershell` in the address bar.
-    - In PowerShell prompt, type `pip install .[plot]` to install the dependencies.
+![main screen](https://raw.githubusercontent.com/andrewzwicky/TripleAgent/master/triple_agent/images/wiki/open_ps.png)
+    - In PowerShell prompt, type `pip install .[plot]` and hit enter to install the dependencies.
+![main screen](https://raw.githubusercontent.com/andrewzwicky/TripleAgent/master/triple_agent/images/wiki/ps.png)
