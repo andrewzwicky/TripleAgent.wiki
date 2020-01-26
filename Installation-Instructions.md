@@ -1,7 +1,6 @@
 The following steps will install the basic plotting functionality, allowing you to analyze the pre-parsed replays and plot the results.
 
 1. Install [Python 3.7](https://www.python.org/downloads/): 
-    - Python 3.8+ will likely work, but I haven’t tested it.
 
 2. Clone [Triple Agent Repository](https://github.com/andrewzwicky/TripleAgent)
     - Cloning this repository is the easiest way to get the data onto your computer & easily get updates in the future.
