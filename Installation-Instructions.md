@@ -4,7 +4,7 @@ The following steps will install the basic plotting functionality, allowing you 
     - Here is a good [walkthrough](https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html).  You don't need to install Python 3.7.4 specifically, just the latest 3.7 release.
 
 2. Clone [Triple Agent Repository](https://github.com/andrewzwicky/TripleAgent)
-    - "Cloning" a repository is a way to get a copt of that repository onto your computer.  Cloning also keeps a link to the original repository, so that updates can be easily downloaded in the future.
+    - "Cloning" a repository is a way to get a copy of that repository onto your computer.  Cloning also keeps a link to the original repository, so that updates can be easily downloaded in the future.
     - Downloading a .zip is also an option, but would need to be re-downloaded each time updates are made.
     - Cloning requires Github account, downloading .zip does not.
     - I've found [Github Desktop](https://desktop.github.com/) is the simplest way to clone Github repositories.
