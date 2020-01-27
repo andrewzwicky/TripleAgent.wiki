@@ -6,4 +6,4 @@
 
 **Q.** Can I parse timelines on my own replays?
 
-**A.** Hopefully, eventually, yes.  For now, see [[Parsing Quirks]] for why it's very tricky make that functionality generic for everyone to use.
+**A.** Hopefully, eventually, yes.  For now, see [[Parsing Quirks]] for why it's very tricky to make that functionality portable so that everyone can use.
