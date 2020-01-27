@@ -7,8 +7,8 @@ The following steps will install the basic plotting functionality, allowing you 
     - "Cloning" a repository is a way to get a copy of that repository onto your computer.  Cloning also keeps a link to the original repository, so that updates can be easily downloaded in the future.
     - Downloading a .zip is also an option, but would need to be re-downloaded each time updates are made.
     - Cloning requires Github account, downloading .zip does not.
-    - I've found [Github Desktop](https://desktop.github.com/) is the simplest way to clone Github repositories.
-    - Follow the [Instructions](https://help.github.com/en/desktop/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop).
+    - I've found [Github Desktop](https://desktop.github.com/) is the simplest way to clone Github repositories ([Github Desktop Cloning Instructions](https://help.github.com/en/desktop/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop)).
+    - If you're familiar with git, you can use any preferred method to clone the repository onto you computer.
 
 3. Install Python Libraries
     - Triple Agent uses a few third party python packages to produce the pretty plots and crunch the numbers.
