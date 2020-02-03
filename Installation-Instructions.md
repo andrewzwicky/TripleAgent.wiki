@@ -2,6 +2,7 @@ The following steps will install the basic plotting functionality, allowing you 
 
 1. Install [Python 3.7](https://www.python.org/downloads/): 
     - Here is a good [walkthrough](https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html).  You don't need to install Python 3.7.4 specifically, just the latest 3.7 release.
+    - Make sure when you install, that python is added to your `PATH`, this will allow you to run python scripts from anywhere on your machine. [Windows Specific Instructions](https://docs.python.org/3/using/windows.html#installation-steps)
 
 2. Clone [Triple Agent Repository](https://github.com/andrewzwicky/TripleAgent)
     - "Cloning" a repository is a way to get a copy of that repository onto your computer.  Cloning also keeps a link to the original repository, so that updates can be easily downloaded in the future.
