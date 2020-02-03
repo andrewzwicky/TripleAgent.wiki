@@ -20,6 +20,7 @@ The following steps will install the basic plotting functionality, allowing you 
 ![main screen](https://raw.githubusercontent.com/andrewzwicky/TripleAgent/master/triple_agent/images/wiki/open_ps.png)
     - In PowerShell prompt, type `pip install .[plot]` and hit enter to install the dependencies.
 ![main screen](https://raw.githubusercontent.com/andrewzwicky/TripleAgent/master/triple_agent/images/wiki/ps.png)
+    - NOTE: you may need to run powershell as admin to run this, I don't know the exact reason for this, unfortunately.
 
 
 NOTE: This installs all the functionality needed to inspect game data, plot different parts of the data, etc.  This does not install the necessary functionality to parse timelines.  This functionality is not portable enough for me to support installation on other people's machines _yet_.  It's coming, but may be a longs ways off due to the nature of OCR.  See [[Parsing Quirks]] for more information.
