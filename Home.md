@@ -3,6 +3,8 @@
 
 [[Frequently Asked Questions]]
 
+[[Walkthrough Stream]]
+
 ## Triple Agent Basics
 [[Included Functionality]]
 
