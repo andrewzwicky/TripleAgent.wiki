@@ -11,4 +11,4 @@ TripleAgent can fetch replays from the [SpyParty Fans](https://www.spypartyfans.
 This is covered in [fetch_replays.py](../blob/master/triple_agent/organization/fetch_replays.py).
 
 ## Parse
-The main innovation in TripleAgent is the ability to take a SpyParty replay file and parse the timeline images into text.  In summary, this is done by using [pyautogui](https://pyautogui.readthedocs.io/en/latest/) to scroll the timeline, [mss](https://pypi.org/project/mss/) to grab screenshots of the timeline, and [tesseract](https://github.com/tesseract-ocr/tesseract) and [pytesseract](https://pypi.org/project/pytesseract/) to turn the images into actual text.
+The main innovation in TripleAgent is the ability to take a SpyParty replay file and parse the timeline images into text.  In summary, this is done by using [pyautogui](https://pyautogui.readthedocs.io/en/latest/) to scroll the timeline, [mss](https://pypi.org/project/mss/) to grab screenshots of the timeline, and [hashing](https://en.wikipedia.org/wiki/Hash_function) to match those screenshots against known items to turn them into usable information.
