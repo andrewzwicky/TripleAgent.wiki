@@ -12,4 +12,4 @@
 
 [Running Reports on Filtered Game List](https://github.com/andrewzwicky/TripleAgent/blob/master/examples/custom_filter_example.ipynb)
 
-[[Folder Structures]]
+[[Event Folder Structures]]
